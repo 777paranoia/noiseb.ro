@@ -24,8 +24,6 @@ jobs:
         with:
           path: .
 
-  # Separate job so the artifact is fully registered before deploy looks for it,
-  # and so a failed deploy can be re-run without re-uploading.
   deploy:
     needs: build
     runs-on: ubuntu-latest
