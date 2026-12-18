@@ -13,3 +13,7 @@ Gemfile.lock
 
 /readable/
 /.tools/node_modules/
+/forum/.private/
+/forum/.test/
+/.tools
+/forum

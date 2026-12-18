@@ -20,9 +20,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Stage only the static archive
+        run: |
+          mkdir _site
+          mv index.html CNAME .nojekyll TEXT.OVER.png albums _site/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
   deploy:
     needs: build
