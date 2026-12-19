@@ -23,7 +23,7 @@ jobs:
       - name: Stage only the static archive
         run: |
           mkdir _site
-          mv index.html CNAME .nojekyll TEXT.OVER.png albums _site/
+          mv index.html CNAME .nojekyll 1e2b96c8ac3af8fa7a5bd5e1b8712fbc.png albums _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
