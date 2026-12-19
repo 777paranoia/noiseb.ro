@@ -21,3 +21,4 @@ Gemfile.lock
 /.claude
 /.github
 
+*.DS_Store*
